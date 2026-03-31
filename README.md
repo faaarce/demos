@@ -131,3 +131,4 @@ pnpm prisma studio
 |--------|------|-------------|
 | GET | `/` | Health check |
 | GET | `/users` | List all users |
+# demos
